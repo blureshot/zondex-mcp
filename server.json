@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.blureshot/zondex",
+  "title": "Zondex Website Technology and DNS Lookup",
+  "description": "Website tech stack, mail provider and DNS SaaS lookup, plus counts across a 37M site catalog.",
+  "version": "1.0.0",
+  "websiteUrl": "https://zondex.io/api/",
+  "icons": [
+    {
+      "src": "https://zondex.io/static/zondex/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zondex.io/mcp/",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer <Zondex API key>. Without it the tools work with masked contacts and a lower rate limit.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/zondex-mcp",
+    "source": "github"
+  }
+}

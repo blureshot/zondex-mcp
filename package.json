@@ -1,0 +1,36 @@
+{
+  "name": "zondex-mcp",
+  "version": "1.0.0",
+  "description": "Zondex: website technology, mail provider and DNS SaaS lookup and counts over MCP. Stdio bridge to the hosted server.",
+  "mcpName": "io.github.blureshot/zondex",
+  "bin": {
+    "zondex-mcp": "bin/zondex-mcp.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/check-remote.mjs"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.19.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "technographics",
+    "tech-stack",
+    "dns",
+    "spf",
+    "mx-records",
+    "lead-generation",
+    "zondex"
+  ],
+  "homepage": "https://zondex.io/api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blureshot/zondex-mcp.git"
+  },
+  "license": "MIT"
+}
