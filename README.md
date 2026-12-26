@@ -128,6 +128,14 @@ This repository contains a small stdio bridge to the hosted server, built on [mc
 
 `ZONDEX_API_KEY` is optional. `ZONDEX_MCP_URL` overrides the endpoint.
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/blureshot/zondex-mcp
+```
+
+The extension manifest `gemini-extension.json` connects Gemini CLI to the remote endpoint.
+
 ## Example prompts
 
 - What does buffer.com run on, and which mail provider does it use?

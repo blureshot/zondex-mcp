@@ -1,0 +1,10 @@
+{
+  "name": "zondex",
+  "description": "Zondex: count websites by platform, hosting country, mail provider and DNS TXT/SPF SaaS, and look up one domain's technologies.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "zondex": {
+      "httpUrl": "https://zondex.io/mcp/"
+    }
+  }
+}
